@@ -1,0 +1,416 @@
+container_id = CR!TESTTESTTESTTESTTESTTESTTEST
+version = 2
+header_len = 1080
+chunk_size = 4096
+compression_type = 0
+drm_scheme = 0
+format_capabilities = $593::[]
+symbols: import_max_id = 834, max_id = 848, locals = 14
+  e4-thumb
+  e4
+  eB-thumb
+  eB
+  l1
+  l8
+  c0
+  c7
+  nF
+  nE
+  resource/rsrc6
+  resource/rsrc5
+  resource/rsrcD
+  resource/rsrcC
+entities: 24
+[0] $164 e4-thumb (56 bytes)
+  {
+    $161: $285
+    $162: "image/jpg"
+    $165: "resource/rsrc6"
+    $422: 341
+    $423: 512
+    $175: e4-thumb
+  }
+[1] $164 e4 (61 bytes)
+  {
+    $161: $285
+    $162: "image/jpg"
+    $165: "resource/rsrc5"
+    $422: 900
+    $423: 1350
+    $175: e4
+    $214: e4-thumb
+  }
+[2] $164 eB-thumb (56 bytes)
+  {
+    $161: $285
+    $162: "image/jpg"
+    $165: "resource/rsrcD"
+    $422: 341
+    $423: 512
+    $175: eB-thumb
+  }
+[3] $164 eB (61 bytes)
+  {
+    $161: $285
+    $162: "image/jpg"
+    $165: "resource/rsrcC"
+    $422: 900
+    $423: 1350
+    $175: eB
+    $214: eB-thumb
+  }
+[4] $258 $348 (26 bytes)
+  {
+    $169:
+      [
+        {
+          $178: $351
+          $170: [c0, c7]
+        }
+      ]
+  }
+[5] $259 l1 (44 bytes)
+  {
+    $176: l1
+    $146:
+      [
+        {
+          $155: 3
+          $56: 900
+          $57: 1350
+          $546: $377
+          $159: $271
+          $175: e4
+        }
+      ]
+  }
+[6] $259 l8 (44 bytes)
+  {
+    $176: l8
+    $146:
+      [
+        {
+          $155: 10
+          $56: 900
+          $57: 1350
+          $546: $377
+          $159: $271
+          $175: eB
+        }
+      ]
+  }
+[7] $260 c0 (54 bytes)
+  {
+    $174: c0
+    $141:
+      [
+        {
+          $155: 2
+          $176: l1
+          $66: 900
+          $67: 1350
+          $156: $326
+          $140: $320
+          $159: $270
+          $434: $441
+        }
+      ]
+  }
+[8] $260 c7 (54 bytes)
+  {
+    $174: c7
+    $141:
+      [
+        {
+          $155: 9
+          $176: l8
+          $66: 900
+          $67: 1350
+          $156: $326
+          $140: $320
+          $159: $270
+          $434: $441
+        }
+      ]
+  }
+[9] $264 $348 (32 bytes)
+  [
+    {
+      $174: c0
+      $181: [2, 3]
+    }
+    {
+      $174: c7
+      $181: [9, 10]
+    }
+  ]
+[10] $265 $348 (49 bytes)
+  [
+    {
+      $184: 0
+      $185: 2
+    }
+    {
+      $184: 1
+      $185: 3
+    }
+    {
+      $184: 2
+      $185: 9
+    }
+    {
+      $184: 3
+      $185: 10
+    }
+    {
+      $184: 4
+      $185: 0
+    }
+  ]
+[11] $389 $348 (22 bytes)
+  [
+    {
+      $178: $351
+      $392: [nF, nE]
+    }
+  ]
+[12] $391 nF (57 bytes)
+  {
+    $235: $237
+    $239: nF
+    $247:
+      [
+        {
+          $241:
+            {
+              $244: "1"
+            }
+          $246:
+            {
+              $155: 3
+              $143: 0
+            }
+        }
+        {
+          $241:
+            {
+              $244: "2"
+            }
+          $246:
+            {
+              $155: 10
+              $143: 0
+            }
+        }
+      ]
+  }
+[13] $391 nE (57 bytes)
+  {
+    $235: $236
+    $239: nE
+    $247:
+      [
+        {
+          $238: $233
+          $241:
+            {
+              $244: "cover-nav-unit"
+            }
+          $246:
+            {
+              $155: 2
+              $143: 0
+            }
+        }
+      ]
+  }
+[14] $395 $348 (8 bytes)
+  {
+    $247: []
+  }
+[15] $419 $348 (184 bytes)
+  $419::
+    {
+      $252:
+        [
+          {
+            $155: "CR!TESTTESTTESTTESTTESTTESTTEST"
+            $181: [e4-thumb, e4, eB-thumb, eB, l1, l8, c0, c7, nF, nE, resource/rsrc6, resource/rsrc5, resource/rsrcD, resource/rsrcC]
+          }
+        ]
+      $253:
+        [
+          {
+            $155: c0
+            $254: [e4-thumb, e4]
+          }
+          {
+            $155: c7
+            $254: [eB-thumb, eB]
+          }
+          {
+            $155: e4-thumb
+            $254: [resource/rsrc6]
+          }
+          {
+            $155: e4
+            $254: [resource/rsrc5]
+          }
+          {
+            $155: eB-thumb
+            $254: [resource/rsrcD]
+          }
+          {
+            $155: eB
+            $254: [resource/rsrcC]
+          }
+        ]
+    }
+[16] $490 $348 (462 bytes)
+  {
+    $491:
+      [
+        {
+          $495: "kindle_title_metadata"
+          $258:
+            [
+              {
+                $492: "book_id"
+                $307: "TestBookId0000000000000"
+              }
+              {
+                $492: "cover_image"
+                $307: "e4"
+              }
+              {
+                $492: "language"
+                $307: "en"
+              }
+              {
+                $492: "content_id"
+                $307: "DEADBEEF00004000800000000000CAFE"
+              }
+              {
+                $492: "cde_content_type"
+                $307: "PDOC"
+              }
+              {
+                $492: "ASIN"
+                $307: "DEADBEEF00004000800000000000CAFE"
+              }
+              {
+                $492: "title"
+                $307: "book"
+              }
+              {
+                $492: "asset_id"
+                $307: "CR!TESTTESTTESTTESTTESTTESTTEST"
+              }
+            ]
+        }
+        {
+          $495: "kindle_audit_metadata"
+          $258:
+            [
+              {
+                $492: "file_creator"
+                $307: "cbztokfx"
+              }
+              {
+                $492: "creator_version"
+                $307: "0.1.0"
+              }
+            ]
+        }
+        {
+          $495: "kindle_capability_metadata"
+          $258:
+            [
+              {
+                $492: "yj_fixed_layout"
+                $307: 1
+              }
+            ]
+        }
+      ]
+  }
+[17] $538 $348 (39 bytes)
+  {
+    $192: $375
+    $560: $557
+    $8: 16
+    $169:
+      [
+        {
+          $178: $351
+          $170: [c0, c7]
+        }
+      ]
+  }
+[18] $550 $348 (28 bytes)
+  [
+    {
+      $182:
+        [
+          {
+            $155: 2
+            $143: 0
+          }
+          {
+            $155: 10
+            $143: 0
+          }
+        ]
+    }
+  ]
+[19] $585 $348 (192 bytes)
+  {
+    $590:
+      [
+        {
+          $586: "SDK.Marker"
+          $492: "CanonicalFormat"
+          $589:
+            {
+              $5:
+                {
+                  $587: 2
+                  $588: 0
+                }
+            }
+        }
+        {
+          $586: "com.amazon.yjconversion"
+          $492: "yj_non_pdf_fixed_layout"
+          $589:
+            {
+              $5:
+                {
+                  $587: 2
+                  $588: 0
+                }
+            }
+        }
+        {
+          $586: "com.amazon.yjconversion"
+          $492: "yj_thumbnails_present"
+          $589:
+            {
+              $5:
+                {
+                  $587: 1
+                  $588: 0
+                }
+            }
+        }
+      ]
+  }
+[20] $417 resource/rsrc6 (15894 bytes)
+  raw jpeg sha1=0f7638fa401a178bffb0d559ed0c80c51397753e
+[21] $417 resource/rsrc5 (210843 bytes)
+  raw jpeg sha1=016e993a02c1a148cbbc9760207c5c77e440fe31
+[22] $417 resource/rsrcD (15951 bytes)
+  raw jpeg sha1=eb13465ccf6258086b37df6c93f39b230115364a
+[23] $417 resource/rsrcC (210790 bytes)
+  raw jpeg sha1=fa8fa113c2316552e50c0977ca6fada26fed0f9f
+trailer = [{key:"kfxgen_package_version",value:"cbztokfx-0.1.0"},{key:"kfxgen_application_version",value:"cbztokfx-0.1.0"},{key:"kfxgen_payload_sha1",value:"3ef4a2ad8073c7151b2ece9b7b2724827d747621"},{key:"kfxgen_acr",value:"CR!TESTTESTTESTTESTTESTTESTTEST"}]

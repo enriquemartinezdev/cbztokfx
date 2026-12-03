@@ -1,0 +1,40 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ion",
+    "crates/kfxc",
+    "crates/kfxread",
+    "crates/book",
+    "crates/imaging",
+    "crates/cbz",
+    "crates/cli",
+]
+
+[workspace.package]
+edition = "2021"
+license = "GPL-3.0-only"
+rust-version = "1.94"
+
+[workspace.dependencies]
+ion = { path = "crates/ion" }
+kfxc = { path = "crates/kfxc" }
+kfxread = { path = "crates/kfxread" }
+book = { path = "crates/book" }
+imaging = { path = "crates/imaging" }
+cbz = { path = "crates/cbz" }
+cli = { path = "crates/cli" }
+
+anyhow = "1.0"
+thiserror = "2.0"
+clap = { version = "4.5", features = ["derive"] }
+getrandom = "0.3"
+sha1 = "0.11.0"
+crc32fast = "1.4"
+flate2 = "1.0"
+roxmltree = "0.21.1"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "gif", "webp"] }
+jpeg-encoder = "0.7.1"
+zip = { version = "8.6.0", default-features = false, features = ["deflate"] }
+
+[profile.release]
+lto = true
